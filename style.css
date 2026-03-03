@@ -1,0 +1,74 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+.box{
+    padding-top: 40px;
+    background: transparent;
+    height: 70%;
+    width: 50%;
+
+}
+.box h1{
+    color: rgb(255, 106, 52);
+    font-size: 4rem;
+    
+}
+ h3{
+    text-decoration: none;
+    padding-bottom: 10px;
+}
+.name{
+    padding-bottom: 10px;
+    color: rgb(250, 184, 62);
+    font-size: 14px;
+}
+.email{
+    padding-bottom: 10px;
+    color: rgb(250, 184, 62);
+    font-size: 14px;
+}
+.course{
+    padding-bottom: 10px;
+    color: rgb(112, 111, 110);
+    font-size: 14px;
+}
+
+.phone{
+    padding-bottom: 10px;
+    color: rgb(250, 184, 62);
+    font-size: 14px;
+}
+
+button{
+    width: 40%;
+    height: 40px;
+    border-radius: 8px;
+    border: none;
+    font-weight: bolder;
+    font-size: 1rem;
+    background: rgb(252, 99, 43);
+
+}
+button:hover{
+    scale: 1.1; 
+    background: rgb(241, 67, 3);
+}
+button:active{
+    background: rgb(255, 106, 52);
+}
+
+#logo{
+    height: 360px;
+    height: 360px;
+    border-radius: 50%;
+    position: relative;
+    left: -30px;
+}
